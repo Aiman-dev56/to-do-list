@@ -1,0 +1,129 @@
+.todo-sec {
+    background-color: rgb(9, 65, 93);
+    width: 60%;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 85vh;
+    color: wheat;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+#addTaskBtn {
+    position: absolute;
+    left: 50%;
+    bottom: -25px;
+    /* Half outside the box */
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+#addTaskBtn:hover {
+    transform: translateX(-50%) scale(1.1);
+}
+
+.login-sec {
+    width: 90%;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 40px;
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(15px);
+}
+
+/* 🔹 Main login container (the overlay) */
+.login {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+}
+
+/* 🔹 When popup is shown */
+.login.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.login.show .login-sec {
+    transform: scale(1);
+}
+
+.login-sec h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+#Register a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding-left: 5px;
+}
+
+.register {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+}
+
+.register-sec {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 40px;
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(15px);
+}
+
+.register.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.register.show .register-sec {
+    transform: scale(1);
+}
+
+.register-sec h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+#log a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding-left: 5px;
+}
